@@ -1,11 +1,156 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Такси Трек — интерактивная экономика дневной подписки 100 ₽ для инвестора"><title>Такси Трек — экономика подписки 100 ₽</title><style>
 :root{--ink:#2c1b3b;--muted:#816a97;--line:#e9e0f1;--v:#713be4}*{box-sizing:border-box}body{margin:0;background:#f9f6fc;color:var(--ink);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.wrap{max-width:1120px;padding:0 24px;margin:auto}.top{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:15px}.top b{letter-spacing:1px;color:#6931be}.top a{text-decoration:none;color:#7144bb;font-weight:700}h1{font-size:clamp(34px,5vw,54px);line-height:1.13;letter-spacing:-1.6px;margin:12px 0 15px}.hero{background:linear-gradient(130deg,#fff,#f5edff);padding:60px 0 48px}.ey{letter-spacing:1.6px;text-transform:uppercase;color:#7a42d9;font-size:12px;font-weight:900}p{color:#765f89}.lead{font-size:17px;max-width:850px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 32px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 10px 24px #4e36640d}.card span{font-size:12px;color:var(--muted)}.card strong{display:block;font-size:clamp(23px,3vw,32px);line-height:1.2;margin:7px 0}.cols{display:grid;grid-template-columns:.86fr 1.14fr;gap:18px}.panel h2{margin:0 0 18px;font-size:22px}.field{display:grid;grid-template-columns:1fr minmax(100px,138px);align-items:center;gap:14px;margin-bottom:12px}.field label{font-size:14px}.field input{width:100%;padding:11px 12px;border:1px solid #dcd0e8;border-radius:12px;color:var(--ink);font-size:16px;background:#fff}.row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #eee7f5}.row span{color:#806997}.row b{text-align:right}.positive{color:#6332b7}.negative{color:#b33450}table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;color:#806997;background:#f6f1fa}td,th{padding:10px;border-bottom:1px solid #eae2f0}td:last-child,th:last-child{text-align:right}td input{width:110px;padding:8px;text-align:right;border:1px solid #d9cde8;border-radius:8px}.hint{background:#f8f2fe;padding:16px;border:1px solid #e8dcf5;border-radius:14px;color:#745c85;font-size:13px;margin:16px 0}.section{padding:32px 0}.fine{font-size:12px;color:#857095}button{border:0;background:#783add;color:#fff;padding:11px 16px;border-radius:12px;cursor:pointer;font-weight:800}footer{margin-top:42px;padding:35px 0;background:#281837;color:#e4d7f0}footer a{color:#e4d7f0}@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}@media(max-width:550px){.wrap{padding:0 15px}.cards{gap:9px}.card,.panel{padding:16px}.field{grid-template-columns:1fr 115px}.top{font-size:13px}}
-.cards .card:nth-child(1){border-top:5px solid #2563eb}.cards .card:nth-child(2){border-top:5px solid #f59e0b}.cards .card:nth-child(3){border-top:5px solid #ef4444}.cards .card:nth-child(4){border-top:5px solid #16a34a}.positive{color:#15803d}.vizbar{display:flex;height:28px;border-radius:8px;overflow:hidden;background:#eee}.vizbar i{display:block}.vizlegend{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:18px 0}.vizlegend b{display:block;font-size:22px}.scenarioBar{height:8px;border-radius:4px;margin-top:5px}.metricGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.metricGrid .card strong{color:#713be4}.paymentBox{border:1px solid #e4e4e4;border-radius:18px;padding:16px;margin-top:24px;color:#171717;background:#fff}.paymentBox p{color:#666;margin:0 0 10px;font-size:14px}.paymentPrice,.paymentMargin strong{display:block;font-size:24px;line-height:1.4;margin-bottom:12px}.paymentBox .vizbar{height:14px;border-radius:20px}.paymentBox .vizlegend{display:flex;flex-direction:column;gap:12px;margin:14px 0 20px}.paymentBox .vizlegend>div{display:flex;align-items:center;gap:9px;padding:0!important;border:0!important}.paymentBox .vizlegend b{margin-left:auto;font-size:16px;font-weight:600}.paymentMargin{border-top:1px solid #e4e4e4;padding-top:18px}.paymentMargin strong{color:#006b2b}.paymentMargin strong.negative{color:#b33450}.cards .card:nth-child(1){border-top-color:#9333ea}.cards .card:nth-child(2){border-top-color:#f59e0b}.cards .card:nth-child(3){border-top-color:#64748b}.cards .card:nth-child(4){border-top-color:#16a34a}</style></head><body><header><div class="wrap top"><b>ТАКСИ ТРЕК · ФИНАНСЫ</b><a href="./index.html">← На главную</a></div></header>
+.cards .card:nth-child(1){border-top:5px solid #2563eb}.cards .card:nth-child(2){border-top:5px solid #f59e0b}.cards .card:nth-child(3){border-top:5px solid #ef4444}.cards .card:nth-child(4){border-top:5px solid #16a34a}.positive{color:#15803d}.vizbar{display:flex;height:28px;border-radius:8px;overflow:hidden;background:#eee}.vizbar i{display:block}.vizlegend{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:18px 0}.vizlegend b{display:block;font-size:22px}.scenarioBar{height:8px;border-radius:4px;margin-top:5px}.metricGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.metricGrid .card strong{color:#713be4}.paymentBox{border:1px solid #e4e4e4;border-radius:18px;padding:16px;margin-top:24px;color:#171717;background:#fff}.paymentBox p{color:#666;margin:0 0 10px;font-size:14px}.paymentPrice,.paymentMargin strong{display:block;font-size:24px;line-height:1.4;margin-bottom:12px}.paymentBox .vizbar{height:14px;border-radius:20px}.paymentBox .vizlegend{display:flex;flex-direction:column;gap:12px;margin:14px 0 20px}.paymentBox .vizlegend>div{display:flex;align-items:center;gap:9px;padding:0!important;border:0!important}.paymentBox .vizlegend b{margin-left:auto;font-size:16px;font-weight:600}.paymentMargin{border-top:1px solid #e4e4e4;padding-top:18px}.paymentMargin strong{color:#006b2b}.paymentMargin strong.negative{color:#b33450}.cards .card:nth-child(1){border-top-color:#9333ea}.cards .card:nth-child(2){border-top-color:#f59e0b}.cards .card:nth-child(3){border-top-color:#64748b}.cards .card:nth-child(4){border-top-color:#16a34a}.paymentBox .vizlegend>div{border:0!important;padding:0!important}.paymentBox .vizlegend{gap:12px}.paymentBox .vizlegend b{white-space:nowrap}.cost-per-payment{font-weight:600;white-space:nowrap;color:#713be4}.paymentBox .vizbar{min-height:14px}table#costDetail td:nth-child(2){min-width:110px;text-align:right}#expenses tr td:nth-child(3){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.card .negative{color:#b33450}input:focus-visible,button:focus-visible{outline:2px solid #9333ea;outline-offset:2px}@media(max-width:550px){#expenses td,#expenses th{padding:9px 5px}#expenses input{width:88px}#expenses tr td:first-child{min-width:160px}} </style></head><body><header><div class="wrap top"><b>ТАКСИ ТРЕК · ФИНАНСЫ</b><a href="./index.html">← На главную</a></div></header>
 <div class="hero"><div class="wrap"><div class="ey">Финансовая модель · версия 17.12.2026</div><h1>Что остаётся с подписки 100 ₽</h1><p class="lead">Модель для ООО на УСН «доходы минус расходы» 15%. Выручка, комиссии, регулярные расходы и прибыль пересчитываются автоматически. Все стартовые суммы расходов — плановые допущения, не подтверждённые счета.</p><div class="cards"><div class="card"><span>Выручка за месяц</span><strong id="revenueTop">—</strong></div><div class="card"><span>Расходы и эквайринг</span><strong id="costsTop">—</strong></div><div class="card"><span>Расчётный налог</span><strong id="taxTop">—</strong></div><div class="card"><span>Остаток до дивидендов</span><strong id="profitTop">—</strong></div></div></div></div>
-<main class="wrap section"><div class="cols"><div class="panel"><h2>Параметры подписки</h2><div class="field"><label for="price">Цена одного дня, ₽</label><input id="price" type="number" min="0" value="100"></div><div class="field"><label for="drivers">Платящие водители</label><input id="drivers" type="number" min="0" value="200"></div><div class="field"><label for="days">Оплаченных дней на водителя в месяц</label><input id="days" type="number" min="0" max="31" value="20"></div><div class="field"><label for="acq">Эквайринг, % от выручки</label><input id="acq" type="number" min="0" max="100" step=".1" value="3"></div><div class="field"><label for="rate">УСН «доходы минус расходы», %</label><input id="rate" type="number" min="0" max="100" step=".1" value="15"></div><button id="reset">Вернуть исходный сценарий</button><div class="hint">В сценарии по умолчанию: 200 платящих водителей × 20 оплаченных дней × 100 ₽. Промокоды, скидки, реферальные выплаты, НДС, зарплата директора, выплаты собственникам и дополнительные обязательные взносы в базовый расчёт не заложены — их нужно учесть отдельно, если применимы.</div></div>
-<div class="panel"><h2>Разбор выручки</h2><div class="row"><span>Число оплаченных дней</span><b id="paidDays">—</b></div><div class="row"><span>Поступления от подписки</span><b id="revenue">—</b></div><div class="row"><span>Комиссия приёма платежей</span><b id="fee">—</b></div><div class="row"><span>Регулярные статьи расходов</span><b id="fixed">—</b></div><div class="row"><span>В том числе резерв, не включённый в налоговые расходы</span><b id="reserve">—</b></div><div class="row"><span>Налоговая база, оценочно</span><b id="base">—</b></div><div class="row"><span>Условная оценка УСН за месяц</span><b id="tax">—</b></div><div class="row"><span><strong>Остаток после текущих расходов и налога</strong></span><b id="profit">—</b></div><div class="row"><span>Прибыль/убыток на один оплаченный день</span><b id="perDay">—</b></div><div class="row"><span>Рентабельность по выручке</span><b id="margin">—</b></div><div class="hint">Налоговый минимум 1% от годовой выручки применяется по итогам налогового периода, а не как самостоятельный ежемесячный налог. Здесь для ориентировочного сравнения показан больший из расчёта по ставке и 1% выручки; реальные авансы и итоговый налог рассчитываются нарастающим итогом за год.</div></div></div>
-<section class="section"><div class="panel"><h2>Экономика в цифрах</h2><div class="metricGrid"><div class="card"><span>Точка безубыточности, водителей</span><strong id="breakEven">—</strong></div><div class="card"><span>Остаток за год при неизменном сценарии</span><strong id="annual">—</strong></div><div class="card"><span>Запас водителей до безубыточности</span><strong id="buffer">—</strong></div></div><div class="paymentBox"><p>Распределение одной оплаты</p><strong id="paymentPrice" class="paymentPrice">—</strong><div id="vizbar" class="vizbar" role="img" aria-label="Распределение выручки"></div><div id="vizlegend" class="vizlegend"></div><div class="paymentMargin"><p>Расчётная рентабельность продаж</p><strong id="paymentMargin">—</strong></div><p class="fine" id="viznote"></p></div></div></section><section class="section"><div class="panel"><h2>План постоянных затрат — изменяй суммы</h2><p>Все значения в ₽/месяц. Отдельная отметка «резерв» означает, что отложенные средства уменьшают доступный остаток, но сами по себе не признаются налоговым расходом.</p><div style="overflow:auto"><table><thead><tr><th>Статья</th><th>План, ₽/мес</th></tr></thead><tbody id="expenses"></tbody><tfoot><tr><th>Всего план расходов и резервов</th><th id="expenseTotal">—</th></tr></tfoot></table></div><p class="fine">Признание конкретных фактических затрат в налоговом учёте зависит от документов, назначения, даты оплаты и применимых норм. Плановые цифры не заменяют расчёт бухгалтера. Сервер, инструменты и работа разработчика — оценочные статьи.</p></div></section>
-<section class="section"><div class="panel"><h2>Сценарии по количеству платящих водителей</h2><p>Цена дня и среднее число оплаченных дней берутся из калькулятора выше.</p><div style="overflow:auto"><table><thead><tr><th>Водителей</th><th>Выручка</th><th>Налог (оценка)</th><th>Остаток</th></tr></thead><tbody id="scenarios"></tbody></table></div></div></section>
+<main class="wrap section"><div class="cols"><div class="panel"><h2>Параметры подписки</h2><div class="field"><label for="price">Цена одного дня, ₽</label><input id="price" type="number" min="0" value="100"></div><div class="field"><label for="drivers">Платящие водители</label><input id="drivers" type="number" min="0" value="200"></div><div class="field"><label for="days">Оплаченных дней на водителя в месяц</label><input id="days" type="number" min="0" max="31" value="20"></div><div class="field"><label for="acq">Эквайринг, % от выручки</label><input id="acq" type="number" min="0" max="100" step=".1" value="3"></div><div class="field"><label for="refundRate">Возвраты, % от выручки</label><input id="refundRate" type="number" min="0" max="100" step=".1" value="0"></div><div class="field"><label for="refRate">Эффективные реферальные выплаты, % после возвратов</label><input id="refRate" type="number" min="0" max="100" step=".1" value="0"></div><div class="field"><label for="rate">УСН «доходы минус расходы», %</label><input id="rate" type="number" min="0" max="100" step=".1" value="15"></div><button id="reset">Вернуть исходный сценарий</button><div class="hint">В сценарии по умолчанию: 200 платящих водителей × 20 оплаченных дней × 100 ₽. Возвраты и реферальные выплаты по умолчанию равны 0%, пока нет подтверждённой статистики. Промокоды, скидки, НДС, зарплата директора, выплаты собственникам и дополнительные обязательные взносы отдельно не учтены. Реферальный процент здесь — эффективная доля от поступлений после возвратов, а не процент от всех приглашённых водителей.</div></div>
+<div class="panel"><h2>Разбор выручки</h2><div class="row"><span>Число оплаченных дней</span><b id="paidDays">—</b></div><div class="row"><span>Поступления от подписки</span><b id="revenue">—</b></div><div class="row"><span>Возвраты покупателям</span><b id="refunds">—</b></div><div class="row"><span>Реферальные выплаты</span><b id="referrals">—</b></div><div class="row"><span>Комиссия приёма платежей</span><b id="fee">—</b></div><div class="row"><span>Регулярные статьи расходов</span><b id="fixed">—</b></div><div class="row"><span>В том числе резерв, не включённый в налоговые расходы</span><b id="reserve">—</b></div><div class="row"><span>Налоговая база, оценочно</span><b id="base">—</b></div><div class="row"><span>Условная оценка УСН за месяц</span><b id="tax">—</b></div><div class="row"><span><strong>Остаток после текущих расходов и налога</strong></span><b id="profit">—</b></div><div class="row"><span>Прибыль/убыток на один оплаченный день</span><b id="perDay">—</b></div><div class="row"><span>Рентабельность по выручке</span><b id="margin">—</b></div><div class="hint">Налог рассчитан как иллюстрация: 15% от положительной условной налоговой базы или 1% от выручки после возвратов, если он больше. Минимальный налог 1% рассчитывается по итогам года, а не ежемесячно. Фактический налог, вычитаемость реферальных выплат и эквайринга зависят от документов и действующих правил; налоговые авансы рассчитываются нарастающим итогом.</div></div></div>
+<section class="section"><div class="panel"><h2>Экономика в цифрах</h2><div class="metricGrid"><div class="card"><span>Точка безубыточности, водителей</span><strong id="breakEven">—</strong></div><div class="card"><span>Остаток за год при неизменном сценарии</span><strong id="annual">—</strong></div><div class="card"><span>Запас водителей до безубыточности</span><strong id="buffer">—</strong></div></div><div class="paymentBox"><p>Распределение одной оплаты</p><strong id="paymentPrice" class="paymentPrice">—</strong><div id="vizbar" class="vizbar" role="img" aria-label="Распределение выручки"></div><div id="vizlegend" class="vizlegend"></div><div class="paymentMargin"><p>Расчётная рентабельность продаж</p><strong id="paymentMargin">—</strong></div><p class="fine" id="viznote"></p></div></div></section><section class="section"><div class="panel"><h2>Детализация содержания проекта</h2><p>Меняй расходы — сумма на одну оплаченную подписку пересчитывается автоматически. Колонка «Из 1 оплаты» показывает долю каждой статьи в цене оплаченного дня при выбранном количестве водителей и оплат. Резерв уменьшает денежный остаток, но не считается налоговым расходом.</p><div style="overflow:auto"><table><thead><tr><th>Статья</th><th>План, ₽/мес</th><th>Из 1 оплаты</th></tr></thead><tbody id="expenses"></tbody><tfoot><tr><th>Всего план расходов и резервов</th><th id="expenseTotal">—</th><th id="expensePerPayment">—</th></tr></tfoot></table></div><p class="fine">Признание конкретных фактических затрат в налоговом учёте зависит от документов, назначения, даты оплаты и применимых норм. Плановые цифры не заменяют расчёт бухгалтера. Сервер, инструменты и работа разработчика — оценочные статьи.</p></div></section>
+<section class="section"><div class="panel"><h2>Сценарии по количеству платящих водителей</h2><p>Цена дня, оплаченные дни, возвраты и реферальные выплаты берутся из параметров выше.</p><div style="overflow:auto"><table><thead><tr><th>Водителей</th><th>Выручка</th><th>Налог (оценка)</th><th>Остаток</th></tr></thead><tbody id="scenarios"></tbody></table></div></div></section>
 <section class="section"><div class="panel"><h2>Что означает 100 ₽ с одной оплаты</h2><p id="onePayment"></p><div class="hint">Это усреднённое распределение на одну оплаченную дневную подписку при выбранном числе водителей и оплаченных дней. При меньшем объёме постоянные затраты на одну оплату выше. Никакой доходности и окупаемости мы не гарантируем.</div><p class="fine">Источники по общему принципу УСН: <a href="https://www.nalog.gov.ru/rn77/taxation/taxes/usn/" target="_blank" rel="noopener">ФНС России — УСН</a>. Ставка в регионе регистрации ООО и обязанности по НДС требуют отдельной проверки. Все денежные значения указаны в рублях.</p></div></section></main>
 <footer><div class="wrap">ТАКСИ ТРЕК · Инвесторская модель, не публичная оферта · <a href="./index.html">Вернуться на сайт</a></div></footer>
-<script>(function(){'use strict';const rows=[['Сервер в Казахстане',3000,1],['Облачный компьютер',4400,1],['ChatGPT (курс/подписка — оценка)',1800,1],['Claude (курс/подписка — оценка)',1800,1],['Домен (годовой платёж / 12)',100,1],['Резервное копирование',500,1],['Бухгалтерское сопровождение',3000,1],['Банковское обслуживание',1000,1],['Касса и ОФД',2000,1],['Мониторинг и защита',1000,1],['Разработка и поддержка',20000,1],['Маркетинг',10000,1],['Резерв на страховые и непредвиденные платежи',10000,0]];const $=id=>document.getElementById(id);const rub=n=>Math.round(n).toLocaleString('ru-RU')+' ₽', num=id=>Math.max(0,Number($(id).value)||0);const inputs=[];rows.forEach((r,i)=>{const tr=document.createElement('tr');const label=document.createElement('td');label.textContent=r[0]+(r[2]?'':' · резерв');const cell=document.createElement('td');const input=document.createElement('input');input.type='number';input.min=0;input.value=r[1];input.setAttribute('aria-label',r[0]);input.addEventListener('input',refresh);cell.appendChild(input);tr.append(label,cell);$('expenses').appendChild(tr);inputs.push(input)});function calc(n,days,price,acq,rate,fixed,deductible){const count=n*days,rev=count*price,fee=rev*acq/100,base=Math.max(0,rev-fee-deductible);const tax=Math.max(base*rate/100,rev*.01);return {count,rev,fee,base,tax,fixed,profit:rev-fee-fixed-tax}}function refresh(){const price=num('price'),n=num('drivers'),days=Math.min(31,num('days')),acq=Math.min(100,num('acq')),rate=Math.min(100,num('rate'));let fixed=0,deductible=0;rows.forEach((r,i)=>{const amount=Math.max(0,Number(inputs[i].value)||0);fixed+=amount;if(r[2])deductible+=amount});const reserve=fixed-deductible, c=calc(n,days,price,acq,rate,fixed,deductible);const vals={revenueTop:rub(c.rev),costsTop:rub(c.fee+fixed),taxTop:rub(c.tax),profitTop:rub(c.profit),paidDays:c.count.toLocaleString('ru-RU'),revenue:rub(c.rev),fee:'− '+rub(c.fee),fixed:'− '+rub(fixed),reserve:rub(reserve),base:rub(c.base),tax:'− '+rub(c.tax),profit:rub(c.profit),perDay:c.count?rub(c.profit/c.count):'—',margin:c.rev?(100*c.profit/c.rev).toFixed(1)+'%':'—',expenseTotal:rub(fixed)};Object.entries(vals).forEach(([k,v])=>$(k).textContent=v);$('profitTop').className=c.profit>=0?'positive':'negative';$('profit').className=c.profit>=0?'positive':'negative';const unit=days*price, net=1-acq/100, t=rate/100;const need=(fixed===0?0:unit>0&&net>.01&&net*(1-t)>0?Math.ceil(Math.max(fixed/(net-.01),(fixed-t*deductible)/(net*(1-t)))/unit):Infinity);$('breakEven').textContent=Number.isFinite(need)?need.toLocaleString('ru-RU'):'Недостижима';$('annual').textContent=rub(c.profit*12);$('buffer').textContent=Number.isFinite(need)?(n-need).toLocaleString('ru-RU'):'—';const parts=[['Содержание проекта',fixed,'#9333ea'],['Приём платежей',c.fee,'#f59e0b'],['Резерв налога УСН',c.tax,'#64748b'],['Остаток компании',c.profit,'#16a34a']];const precise=v=>v.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+' ₽';$('paymentPrice').textContent=rub(price);$('paymentMargin').textContent=c.rev?(100*c.profit/c.rev).toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+'%':'—';$('paymentMargin').className=c.profit<0?'negative':'';const total=parts.reduce((sum,p)=>sum+Math.max(0,p[1]),0);$('vizbar').replaceChildren();$('vizlegend').replaceChildren();for(const [label,value,color] of parts){const bar=document.createElement('i');bar.style.width=(total?100*Math.max(0,value)/total:0)+'%';bar.style.background=color;bar.title=label+': '+(c.count?precise(value/c.count):'—');$('vizbar').append(bar);const item=document.createElement('div');item.style.borderLeft='4px solid '+color;item.style.paddingLeft='10px';const dot=document.createElement('i');dot.style.cssText='width:10px;height:10px;border-radius:50%;flex:none;background:'+color;const title=document.createElement('span');title.textContent=label;const amount=document.createElement('b');amount.textContent=c.count?precise(value/c.count):'—';item.append(dot,title,amount);$('vizlegend').append(item)}$('viznote').textContent=c.profit<0?'Расходы превышают выручку. Дефицит: '+rub(-c.profit)+'. Полоса показывает структуру затрат.':'Годовой показатель — экстраполяция текущего месяца, не прогноз.';const tb=$('scenarios');tb.replaceChildren();for(const x of [30,50,100,200,300,500]){const v=calc(x,days,price,acq,rate,fixed,deductible);const tr=document.createElement('tr');[x.toLocaleString('ru-RU'),rub(v.rev),rub(v.tax),rub(v.profit)].forEach(t=>{const td=document.createElement('td');td.textContent=t;if(tr.children.length===3){td.style.color=v.profit>=0?'#15803d':'#b33450';td.style.fontWeight='700';const bar=document.createElement('div');bar.className='scenarioBar';bar.style.background=v.profit>=0?'#16a34a':'#ef4444';bar.style.width=Math.min(100,Math.abs(v.profit)/Math.max(1,v.rev)*100)+'%';td.append(bar)}tr.appendChild(td)});tb.appendChild(tr)}$('onePayment').textContent=c.count?'Из '+rub(price)+' за оплаченный день: эквайринг ≈ '+rub(c.fee/c.count)+', доля постоянных расходов и резервов ≈ '+rub(fixed/c.count)+', условная доля налога ≈ '+rub(c.tax/c.count)+', остаток ≈ '+rub(c.profit/c.count)+'.':'При нуле оплаченных дней распределение расходов на одну оплату невозможно.'}['price','drivers','days','acq','rate'].forEach(id=>$(id).addEventListener('input',refresh));$('reset').addEventListener('click',()=>{[['price',100],['drivers',200],['days',20],['acq',3],['rate',15]].forEach(([id,v])=>$(id).value=v);rows.forEach((r,i)=>inputs[i].value=r[1]);refresh()});refresh()})();</script></body></html>
+<script>(function(){
+'use strict';
+const defaults=[
+['Сервер в Казахстане',3000,1],
+['Облачный компьютер',4400,1],
+['ChatGPT / Codex',1800,1],
+['Claude / Claude Code',1800,1],
+['Домен сайта',100,1],
+['Резервное копирование',500,1],
+['Бухгалтерия',3000,1],
+['Банковское обслуживание',1000,1],
+['Касса и ОФД',2000,1],
+['Мониторинг и безопасность',1000,1],
+['Разработка и поддержка',20000,1],
+['Маркетинг',10000,1],
+['Резерв непредвиденных расходов',10000,0]
+];
+const $=id=>document.getElementById(id);
+const rub=n=>Math.round(n).toLocaleString('ru-RU')+' ₽';
+const precise=n=>n.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+' ₽';
+const number=id=>Math.max(0,Number($(id).value)||0);
+const amountInputs=[];
+const perPaymentCells=[];
+const expenseBody=$('expenses');
+defaults.forEach(([label,defaultValue,taxDeductible])=>{
+ const tr=document.createElement('tr');
+ const name=document.createElement('td');
+ name.textContent=label+(taxDeductible?'':' · резерв');
+ const inputCell=document.createElement('td');
+ const input=document.createElement('input');
+ input.type='number'; input.min='0'; input.step='100'; input.value=String(defaultValue);
+ input.setAttribute('aria-label',label+', рублей в месяц');
+ input.addEventListener('input',refresh);
+ inputCell.append(input);
+ const share=document.createElement('td');
+ share.className='cost-per-payment'; share.textContent='—';
+ tr.append(name,inputCell,share);expenseBody.append(tr);
+ amountInputs.push(input);perPaymentCells.push(share);
+});
+function inputs(){
+return {
+ price:number('price'),n:Math.floor(number('drivers')),days:Math.min(31,Math.max(0,number('days'))),
+ acq:Math.min(100,number('acq'))/100,
+ refund:Math.min(100,number('refundRate'))/100,
+ referral:Math.min(100,number('refRate'))/100,
+ rate:Math.min(100,number('rate'))/100,
+};
+}
+function costTotals(){
+let fixed=0,deductible=0;
+defaults.forEach((item,i)=>{
+ const v=Math.max(0,Number(amountInputs[i].value)||0);
+ fixed+=v;if(item[2])deductible+=v;
+});
+return {fixed,deductible,reserve:fixed-deductible};
+}
+function calc(n,options,cost){
+const count=n*options.days,rev=count*options.price;
+const refunds=rev*options.refund,fee=rev*options.acq;
+const referrals=(rev-refunds)*options.referral;
+const taxableBase=Math.max(0,rev-refunds-fee-referrals-cost.deductible);
+// 1% is a comparison-only annual floor proxy, not a monthly tax due.
+const tax=Math.max(taxableBase*options.rate,(rev-refunds)*0.01);
+const profit=rev-refunds-fee-referrals-cost.fixed-tax;
+return {count,rev,refunds,fee,referrals,base:taxableBase,tax,profit,fixed:cost.fixed,reserve:cost.reserve};
+}
+function breakEven(options,cost){
+ if(cost.fixed===0) return 0;
+ if(options.days*options.price<=0)return null;
+ const coeff=1-options.refund-options.acq-(1-options.refund)*options.referral;
+ const profitPerDriver=options.days*options.price*(coeff-Math.max(0,options.rate*coeff,0.01*(1-options.refund)));
+ if(profitPerDriver<=0)return null;
+ let lo=0,hi=1;
+ while(hi<=10000000&&calc(hi,options,cost).profit<0)hi*=2;
+ if(hi>10000000&&calc(hi,options,cost).profit<0)return null;
+ while(lo<hi){const mid=Math.floor((lo+hi)/2);if(calc(mid,options,cost).profit>=-0.000001)hi=mid;else lo=mid+1;}
+ return lo;
+}
+function barCell(value,c){
+ const td=document.createElement('td');td.textContent=rub(value);
+ td.style.fontWeight='700';td.style.color=value>=0?'#15803d':'#b33450';
+ const bar=document.createElement('div');bar.className='scenarioBar';
+ bar.style.background=value>=0?'#16a34a':'#ef4444';bar.style.width='65%';
+ td.append(bar);return td;
+}
+function refresh(){
+ const options=inputs(),cost=costTotals(),c=calc(options.n,options,cost);
+ const values={
+ revenueTop:rub(c.rev),costsTop:rub(c.refunds+c.fee+c.referrals+c.fixed),taxTop:rub(c.tax),
+ profitTop:rub(c.profit),paidDays:c.count.toLocaleString('ru-RU'),revenue:rub(c.rev),
+ refunds:'− '+rub(c.refunds),referrals:'− '+rub(c.referrals),fee:'− '+rub(c.fee),
+ fixed:'− '+rub(c.fixed),reserve:rub(c.reserve),base:rub(c.base),
+ tax:'− '+rub(c.tax),profit:rub(c.profit),perDay:c.count?precise(c.profit/c.count):'—',
+ margin:c.rev?(c.profit/c.rev*100).toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+'%':'—',
+ expenseTotal:rub(c.fixed),expensePerPayment:c.count?precise(c.fixed/c.count):'—'
+ };
+ Object.entries(values).forEach(([id,value])=>$(id).textContent=value);
+ $('profitTop').className=c.profit>=0?'positive':'negative';
+ $('profit').className=c.profit>=0?'positive':'negative';
+ perPaymentCells.forEach((cell,i)=>{
+ const value=Math.max(0,Number(amountInputs[i].value)||0);
+ cell.textContent=c.count?precise(value/c.count):'—';
+ });
+ const need=breakEven(options,cost);
+ $('breakEven').textContent=need===null?'Недостижима':need.toLocaleString('ru-RU');
+ $('annual').textContent=rub(c.profit*12);
+ $('buffer').textContent=need===null?'—':(options.n-need).toLocaleString('ru-RU');
+ $('paymentPrice').textContent=rub(options.price);
+ $('paymentMargin').textContent=c.rev?(c.profit/c.rev*100).toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+'%':'—';
+ $('paymentMargin').className=c.profit<0?'negative':'';
+ const segments=[
+ ['Содержание проекта',c.fixed,'#9333EA'],['Приём платежей',c.fee,'#F59E0B'],
+ ['Возвраты',c.refunds,'#DB2777'],['Реферальные выплаты',c.referrals,'#0891B2'],
+ ['Резерв налога УСН',c.tax,'#64748B'],['Остаток компании',c.profit,'#16A34A']
+ ];
+ const total=segments.reduce((sum,segment)=>sum+Math.max(0,segment[1]),0);
+ $('vizbar').replaceChildren();$('vizlegend').replaceChildren();
+ for(const [label,value,color] of segments){
+ const part=document.createElement('i');
+ part.style.width=(total?100*Math.max(0,value)/total:0)+'%';part.style.background=color;
+ part.title=label+': '+(c.count?precise(value/c.count):'—');
+ $('vizbar').append(part);
+ const item=document.createElement('div');const dot=document.createElement('i');
+ dot.style.cssText='width:10px;height:10px;border-radius:50%;flex:none;background:'+color;
+ const name=document.createElement('span');name.textContent=label;
+ const val=document.createElement('b');val.textContent=c.count?precise(value/c.count):'—';
+ item.append(dot,name,val);$('vizlegend').append(item);
+ }
+ $('viznote').textContent=c.profit<0?'Убыток '+rub(-c.profit)+'. Полоса показывает доли положительных статей; отрицательный остаток не входит в её длину.':'Годовой показатель — умножение текущего месяца на 12, не прогноз.';
+ const tb=$('scenarios');tb.replaceChildren();
+ for(const n of [30,50,100,200,300,500]){
+ const v=calc(n,options,cost);const tr=document.createElement('tr');
+ for(const text of [n.toLocaleString('ru-RU'),rub(v.rev),rub(v.tax)]){
+ const td=document.createElement('td');td.textContent=text;tr.append(td);}
+ tr.append(barCell(v.profit,v));tb.append(tr);
+ }
+ $('onePayment').textContent=c.count?'Из '+rub(options.price)+' за один оплаченный день: содержание проекта '+precise(c.fixed/c.count)+', приём платежей '+precise(c.fee/c.count)+', возвраты '+precise(c.refunds/c.count)+', реферальные выплаты '+precise(c.referrals/c.count)+', условный резерв УСН '+precise(c.tax/c.count)+', остаток '+precise(c.profit/c.count)+'.':'При нуле оплаченных дней распределить расходы на одну оплату невозможно.';
+}
+['price','drivers','days','acq','refundRate','refRate','rate'].forEach(id=>$(id).addEventListener('input',refresh));
+$('reset').addEventListener('click',()=>{
+ for(const [id,value] of [['price',100],['drivers',200],['days',20],['acq',3],['refundRate',0],['refRate',0],['rate',15]])$(id).value=value;
+ defaults.forEach((row,i)=>amountInputs[i].value=String(row[1]));
+ refresh();
+});
+refresh();
+})();</script></body></html>
